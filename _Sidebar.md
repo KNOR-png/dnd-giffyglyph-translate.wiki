@@ -3,4 +3,5 @@
 **31.** [Условия Выживания](https://github.com/KNOR-png/dnd-giffyglyph-translate/wiki/Условия-Выживания)
 
 * **Глава 8: Отдых и Простой**
-**34.** [Короткий Отдых]
+
+**34.** [Короткий Отдых](https://github.com/KNOR-png/dnd-giffyglyph-translate/wiki/Короткий-Отдых)
