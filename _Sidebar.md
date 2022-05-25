@@ -1,9 +1,11 @@
-**Глава 7: Жизнь и Смерть**
+# **Глава 7: Жизнь и Смерть**
 
 **31.** [Условия Выживания](https://github.com/KNOR-png/dnd-giffyglyph-translate/wiki/Условия-Выживания)
 
-**Глава 6: Изыскания**
+# **Глава 6: Изыскания**
 
-**Глава 8: Отдых и Простой**
+**25.** [Совершая Путешествие](https://github.com/KNOR-png/dnd-giffyglyph-translate/wiki/Совершая-Путешествие)
+
+# **Глава 8: Отдых и Простой**
 
 **34.** [Короткий Отдых](https://github.com/KNOR-png/dnd-giffyglyph-translate/wiki/Короткий-Отдых)
