@@ -9,4 +9,5 @@
 # **Глава 8: Отдых и Простой**
 
 **34.** [Короткий Отдых](https://github.com/KNOR-png/dnd-giffyglyph-translate/wiki/Короткий-Отдых)
+
 **35.** [Длительный Отдых](https://github.com/KNOR-png/dnd-giffyglyph-translate/wiki/Длительный-Отдых)
