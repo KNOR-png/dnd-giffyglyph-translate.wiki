@@ -1,12 +1,14 @@
 # **Часть 1: Темнейшие Подземелья**
 
+### **Глава 6: Изыскания**
+
+**25.** [Совершая Путешествие](https://github.com/KNOR-png/dnd-giffyglyph-translate/wiki/Совершая-Путешествие)
+
 ### **Глава 7: Жизнь и Смерть**
 
 **31.** [Условия Выживания](https://github.com/KNOR-png/dnd-giffyglyph-translate/wiki/Условия-Выживания)
 
-### **Глава 6: Изыскания**
 
-**25.** [Совершая Путешествие](https://github.com/KNOR-png/dnd-giffyglyph-translate/wiki/Совершая-Путешествие)
 
 ### **Глава 8: Отдых и Простой**
 
