@@ -1,3 +1,5 @@
+Часть 1: Темнейшие Подземелья
+
 ## **Глава 7: Жизнь и Смерть**
 
 **31.** [Условия Выживания](https://github.com/KNOR-png/dnd-giffyglyph-translate/wiki/Условия-Выживания)
@@ -12,3 +14,4 @@
 
 **35.** [Длительный Отдых](https://github.com/KNOR-png/dnd-giffyglyph-translate/wiki/Длительный-Отдых)
 
+Часть 2: Активные Классы
