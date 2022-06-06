@@ -17,3 +17,9 @@
 **35.** [Длительный Отдых](https://github.com/KNOR-png/dnd-giffyglyph-translate/wiki/Длительный-Отдых)
 
 # **Часть 2: Активные Классы**
+
+### **Глава 3: Жрец**
+
+**7:** [Жрец](https://github.com/KNOR-png/dnd-giffyglyph-translate/wiki/Жрец)
+
+**8:** [Божественные домены](https://github.com/KNOR-png/dnd-giffyglyph-translate/wiki/Жрец-—-Архетипы)
