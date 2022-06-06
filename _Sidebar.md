@@ -1,25 +1,24 @@
 # **Часть 1: Темнейшие Подземелья**
-
 ### **Глава 6: Изыскания**
-
 **25.** [Совершая Путешествие](https://github.com/KNOR-png/dnd-giffyglyph-translate/wiki/Совершая-Путешествие)
 
 ### **Глава 7: Жизнь и Смерть**
-
 **31.** [Условия Выживания](https://github.com/KNOR-png/dnd-giffyglyph-translate/wiki/Условия-Выживания)
 
-
-
 ### **Глава 8: Отдых и Простой**
-
 **34.** [Короткий Отдых](https://github.com/KNOR-png/dnd-giffyglyph-translate/wiki/Короткий-Отдых)
 
 **35.** [Длительный Отдых](https://github.com/KNOR-png/dnd-giffyglyph-translate/wiki/Длительный-Отдых)
 
+
 # **Часть 2: Активные Классы**
 
 ### **Глава 3: Жрец**
-
 **7:** [Жрец](https://github.com/KNOR-png/dnd-giffyglyph-translate/wiki/Жрец)
 
 **8:** [Божественные домены](https://github.com/KNOR-png/dnd-giffyglyph-translate/wiki/Жрец-—-Архетипы)
+
+### **Глава 8: Следопыт**
+**22:** [Следопыт](https://github.com/KNOR-png/dnd-giffyglyph-translate/wiki/Следопыт)
+
+**23:** [Архетипы следопыта](https://github.com/KNOR-png/dnd-giffyglyph-translate/wiki/Следопыт-—-Архетипы)
