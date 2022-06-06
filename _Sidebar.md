@@ -12,6 +12,7 @@
 
 
 # **Часть 2: Активные Классы**
+[Введение](https://github.com/KNOR-png/dnd-giffyglyph-translate/wiki/Классы-—-Введение)
 
 ### **Глава 3: Жрец**
 **7:** [Жрец](https://github.com/KNOR-png/dnd-giffyglyph-translate/wiki/Жрец)
