@@ -19,6 +19,9 @@
 
 **8:** [Божественные домены](https://github.com/KNOR-png/dnd-giffyglyph-translate/wiki/Жрец-—-Архетипы)
 
+### ***Глава 4: Друид**
+**11:** [Круги друидов](https://github.com/KNOR-png/dnd-giffyglyph-translate/wiki/Друид-—-Архетипы)
+
 ### **Глава 8: Следопыт**
 **22:** [Следопыт](https://github.com/KNOR-png/dnd-giffyglyph-translate/wiki/Следопыт)
 
