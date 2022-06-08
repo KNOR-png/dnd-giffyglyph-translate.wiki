@@ -24,6 +24,9 @@
 
 **11:** [Круги друидов](https://github.com/KNOR-png/dnd-giffyglyph-translate/wiki/Друид-—-Архетипы)
 
+### **Глава 7: Паладин**
+**19:** [Паладин](https://github.com/KNOR-png/dnd-giffyglyph-translate/wiki/Паладин)
+
 ### **Глава 8: Следопыт**
 **22:** [Следопыт](https://github.com/KNOR-png/dnd-giffyglyph-translate/wiki/Следопыт)
 
