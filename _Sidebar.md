@@ -27,6 +27,8 @@
 ### **Глава 7: Паладин**
 **19:** [Паладин](https://github.com/KNOR-png/dnd-giffyglyph-translate/wiki/Паладин)
 
+**20:** [Священные клятвы](https://github.com/KNOR-png/dnd-giffyglyph-translate/wiki/Паладин-—-Архетипы)
+
 ### **Глава 8: Следопыт**
 **22:** [Следопыт](https://github.com/KNOR-png/dnd-giffyglyph-translate/wiki/Следопыт)
 
