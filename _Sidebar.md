@@ -15,7 +15,7 @@
 [Введение](https://github.com/KNOR-png/dnd-giffyglyph-translate/wiki/Классы-—-Введение)
 
 ## **Глава 1: Варвар**
-**1:** [Варвар](https://github.com/KNOR-png/dnd-giffyglyph-translate/wiki/Ваврар)
+**1:** [Варвар](https://github.com/KNOR-png/dnd-giffyglyph-translate/wiki/Варвар)
 
 **2:** [Пути дикости](https://github.com/KNOR-png/dnd-giffyglyph-translate/wiki/Варвар-–-Архетипы)
 
