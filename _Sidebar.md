@@ -33,3 +33,8 @@
 **22:** [Следопыт](https://github.com/KNOR-png/dnd-giffyglyph-translate/wiki/Следопыт)
 
 **23:** [Архетипы следопыта](https://github.com/KNOR-png/dnd-giffyglyph-translate/wiki/Следопыт-—-Архетипы)
+
+### **Глава 9: Плут**
+**25:** [Плут](https://github.com/KNOR-png/dnd-giffyglyph-translate/wiki/Плут)
+
+**26:** [Архетипы плута](https://github.com/KNOR-png/dnd-giffyglyph-translate/wiki/Плут-—-Архетипы)
