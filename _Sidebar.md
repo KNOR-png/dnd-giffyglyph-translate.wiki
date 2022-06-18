@@ -14,6 +14,11 @@
 # **Часть 2: Активные Классы**
 [Введение](https://github.com/KNOR-png/dnd-giffyglyph-translate/wiki/Классы-—-Введение)
 
+## **Глава 1: Варвар**
+**1:** [Варвар](https://github.com/KNOR-png/dnd-giffyglyph-translate/wiki/Ваврар)
+
+**2:** [Пути дикости](https://github.com/KNOR-png/dnd-giffyglyph-translate/wiki/Варвар-–-Архетипы)
+
 ### **Глава 3: Жрец**
 **7:** [Жрец](https://github.com/KNOR-png/dnd-giffyglyph-translate/wiki/Жрец)
 
