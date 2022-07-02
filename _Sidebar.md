@@ -43,3 +43,6 @@
 **25:** [Плут](https://github.com/KNOR-png/dnd-giffyglyph-translate/wiki/Плут)
 
 **26:** [Архетипы плута](https://github.com/KNOR-png/dnd-giffyglyph-translate/wiki/Плут-—-Архетипы)
+
+### **Глава 12: Волшебник**
+**37:** [Магические традиции](https://github.com/KNOR-png/dnd-giffyglyph-translate/wiki/Волшебник-–-Архетипы)
